@@ -1,5 +1,5 @@
 {
-  "name": "fluent-ffmpeg",
+  "name": "@taktik/fluent-ffmpeg",
   "version": "2.1.4",
   "description": "A fluent API to FFMPEG (http://www.ffmpeg.org)",
   "keywords": [
@@ -33,5 +33,8 @@
   "main": "index",
   "scripts": {
     "test": "make test"
+  },
+  "publishConfig": {
+    "registry": "https://npm.taktik.be/repository/npm/"
   }
 }
