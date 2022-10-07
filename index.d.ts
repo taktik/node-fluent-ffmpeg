@@ -400,6 +400,7 @@ declare namespace Ffmpeg {
         save(output: string): FfmpegCommand;
         writeToStream(stream: stream.Writable, options?: { end?: boolean }): stream.Writable;
         pipe(stream?: stream.Writable, options?: { end?: boolean }): stream.Writable|stream.PassThrough;
+        unpipe(stream: stream.Writable): void;
         stream(stream: stream.Writable, options?: { end?: boolean }): stream.Writable;
         takeScreenshots(config: number | ScreenshotsConfig, folder?: string): FfmpegCommand;
         thumbnail(config: number | ScreenshotsConfig, folder?: string): FfmpegCommand;
